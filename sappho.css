@@ -162,7 +162,7 @@ input, select, textarea
 
 
 /* fix friends list tab being black */
-.tabBody__133bf, main.container__133bf
+._133bf5eea8e33a34-tabBody, main._133bf5eea8e33a34-container
 {
     background: transparent !important;
 }
@@ -219,8 +219,8 @@ div[class^='placeholder'][class*='font']:after
 
 /* color unread channels bright green, and add arrows after them */
 /* [class*='modeUnread'] [class*='channelName'], aria-label="unread, sdk-mod-bridge (text channel)" */
-/* a[aria-label*='unread'] > div.unread-36eUEm unreadRelevant-2f-VSK > div */
-/* div:nth-child(2) > a > div > div.name-28HaxV.overflow-1wOqNV */
+/* a[aria-label*='unread'] > div._2ea32c412048f708-unread _2ea32c412048f708-unreadImportant > div */
+/* div:nth-child(2) > a > div > div._2ea32c412048f708-name.b0dfc2ed9c57037d-overflow */
 [class*='modeUnread'] [class*='name']
 {
     color: #39FF14 !important;
@@ -277,7 +277,7 @@ img[src^="https://cdn.discordapp.com/avatars/148929066349625344"] + h3 span span
 
 
 /* z index -1 avatar decorations on lower left, otherwise it covers up the green voice chat indicator :( */
-.avatarDecoration_c51b4e
+._44b0c28be7879b7b-avatarDecoration
 {
     z-index: -1 !important;
 }
@@ -291,30 +291,30 @@ div[class^="buttonContainer"]>div>div {
 }
 
 /* remove the exact seperator for the useless react buttons we already torched */
-.separator_f84418
+.f84418acfdbdfe54-separator
 {
     display:none;
 }
 
 /* blur "voice connected" panel because text will otherwise overlap with what's underneath (on dms in particular) */
-section.panels_c48ade
+section._5e434347c823b592-panels
 {
     backdrop-filter: blur(10px) !important;
 }
 
 /* make text input field look a bit nicer by blurring things behind it */
-form.form_f75fb0.formWithLoadedChatInput_f75fb0
+form.f75fb00fb7356cbe-form.f75fb00fb7356cbe-formWithLoadedChatInput
 {
     backdrop-filter: blur(20px) !important;
 }
 
 /* make activity panel fully transparent */
-.panel__5dec7.activityPanel_c48ade {
+._5dec784a68542d60-panel._5e434347c823b592-activityPanel {
     background-color: transparent !important;
 }
 
 /* correct server settings popout also being transparent making things overlap lol */
-.platform-win .standardSidebarView__23e6b {
+.platform-win ._23e6b439306f125a-standardSidebarView {
     background: rgba(0, 0, 0, 0.95) !important;
 }
 
