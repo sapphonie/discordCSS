@@ -14,11 +14,22 @@
 @import url('https://fonts.googleapis.com/css2?family=Inconsolata&family=Lexend+Deca&display=swap');
 
 
+:root {
+  --background-gradient-chat: rgba(0, 0, 0, 0.3);
+  --background-gradient-lower: rgba(0, 0, 0, 0.3);
+  --background-base-lower: rgba(0, 0, 0, 0.1);
+  --custom-theme-base-color-hsl: 0 0% 0%;
+  --custom-theme-base-color-amount: 90%;
+  --custom-theme-base-color: rgba(0, 0, 0, 0.1);
+  --hsl-background-shading: rgba(0, 0, 0, 0.1);
+}
 
-
-
-
-
+._960e4207cea8323e-bg {
+    background: var(--background-image) var(--background-position)/var(--background-size) no-repeat;
+    background-attachment: var(--background-attachment);
+    filter: var(--background-filter);
+    z-index: -1;
+} 
 
 
 
@@ -34,8 +45,8 @@
 {
    --nvbgimg: url("https://raw.githubusercontent.com/sapphonie/discordCSS/refs/heads/master/su_background1.png");
    --nvbgadjust: linear-gradient(
-        rgba(0, 0, 0, 0.75),
-        rgba(0, 0, 0, 0.85)
+        rgba(0, 0, 0, 0.425),
+        rgba(0, 0, 0, 0.525)
     ); /*use this to tone the bg for better visibility*/
    --scrollbar-thin-track: transparent;
    --scrollbar-auto-track: transparent;
